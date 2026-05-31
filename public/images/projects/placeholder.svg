@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#111827"/>
+  <rect x="300" y="150" width="200" height="150" rx="12" fill="#1E293B" stroke="#3B82F6" stroke-width="2" stroke-dasharray="8"/>
+  <text x="400" y="235" text-anchor="middle" fill="#94A3B8" font-family="system-ui" font-size="16">Coming Soon</text>
+  <text x="400" y="330" text-anchor="middle" fill="#64748B" font-family="system-ui" font-size="12">Add your project screenshot here</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#111827"/>
+  <text x="400" y="200" text-anchor="middle" fill="#10B981" font-family="system-ui" font-size="24" font-weight="600">Customer Segmentation</text>
+  <text x="400" y="240" text-anchor="middle" fill="#94A3B8" font-family="system-ui" font-size="14">K-Means Clustering Preview</text>
+  <circle cx="250" cy="320" r="40" fill="#3B82F6" opacity="0.6"/>
+  <circle cx="400" cy="300" r="50" fill="#06B6D4" opacity="0.6"/>
+  <circle cx="550" cy="330" r="35" fill="#10B981" opacity="0.6"/>
+  <circle cx="320" cy="380" r="30" fill="#8B5CF6" opacity="0.6"/>
+  <circle cx="480" cy="370" r="25" fill="#F59E0B" opacity="0.6"/>
+</svg>

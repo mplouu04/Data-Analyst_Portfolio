@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#111827"/>
+      <stop offset="100%" style="stop-color:#0A0F1E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <text x="400" y="200" text-anchor="middle" fill="#06B6D4" font-family="system-ui" font-size="24" font-weight="600">Sales Forecasting</text>
+  <text x="400" y="240" text-anchor="middle" fill="#94A3B8" font-family="system-ui" font-size="14">Time Series Analysis Preview</text>
+  <polyline points="100,350 200,280 300,300 400,220 500,250 600,180 700,200" fill="none" stroke="#3B82F6" stroke-width="3"/>
+  <circle cx="700" cy="200" r="6" fill="#10B981"/>
+</svg>
