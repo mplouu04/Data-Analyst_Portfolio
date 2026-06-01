@@ -21,4 +21,4 @@ jobs:
       - run: npm run lint
       - run: npm run build
         env:
-          NEXT_PUBLIC_SITE_URL: https://data-analyst-portfolio.vercel.app
+          NEXT_PUBLIC_SITE_URL: https://marlouparis-portfolio.vercel.app

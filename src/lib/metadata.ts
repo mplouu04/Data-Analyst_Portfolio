@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://yourusername.github.io";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://marlouparis-portfolio.vercel.app";
 
 export const siteConfig = {
   name: "Marlou Paris",
