@@ -28,7 +28,7 @@ export function About() {
             <div className="absolute inset-0 flex items-center justify-center">
               <div className="text-center">
                 <div className="mx-auto flex h-32 w-32 items-center justify-center rounded-full border-2 border-primary/50 bg-surface font-heading text-4xl font-bold text-primary">
-                  YN
+                  MP
                 </div>
                 <p className="mt-4 font-mono text-sm text-muted">Your Photo Here</p>
               </div>

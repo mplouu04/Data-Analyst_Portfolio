@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://yourusername.github.io";
 
 export const siteConfig = {
-  name: "Your Name",
-  title: "Your Name | Data Analyst Portfolio",
+  name: "Marlou Paris",
+  title: "Marlou Paris | Data Analyst Portfolio",
   description:
     "Data Analyst portfolio showcasing SQL, Python, Power BI, and Tableau projects. Turning data into actionable business insights.",
   url: siteUrl,
@@ -13,7 +13,7 @@ export const siteConfig = {
     github: "https://github.com/yourusername",
     linkedin: "https://linkedin.com/in/yourusername",
     kaggle: "https://kaggle.com/yourusername",
-    email: "your.email@example.com",
+    email: "mptootuff@gmail.com",
   },
 };
 
